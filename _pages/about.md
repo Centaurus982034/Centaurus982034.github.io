@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Ph.D. of The Chinese University of Hong Kong (CUHK)
+subtitle: Ph.D. Candidate, The Chinese University of Hong Kong (CUHK)
 
 profile:
   align: right
@@ -29,16 +29,20 @@ latest_posts:
 
 Hello, thanks for stopping by!
 
-I am currently pursuing my Ph.D. at the Chinese Unviersity of Hong Kong, advised by Prof.[Hong Cheng](https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/) since 2023. Before that, I received my B.S in Applied Mathematics from Sun Yat-sen University and M.S in Pattern Recognition and Intelligence System from Sun Yat-sen University, advised by Prof.[Xiaodan Liang](https://www.sysu-hcp.net/faculty/xiaodanliang.html)
+I am a Ph.D. candidate in Information Systems at the Department of Systems Engineering and Engineering Management, **The Chinese University of Hong Kong (CUHK)** (Aug. 2023 – Jul. 2027, expected), advised by Prof. [Hong Cheng](https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/). Previously, I received my M.S. in Pattern Recognition & Intelligent Systems (2020–2023, advised by Prof. [Xiaodan Liang](https://www.sysu-hcp.net/faculty/xiaodanliang.html)) and B.S. in Mathematics & Applied Mathematics (2016–2020) from **Sun Yat-sen University (SYSU)**. Alongside my doctoral research, I have collaborated closely with industry research labs including **Tencent (Hunyuan)** (Qingyun Program) and **ByteDance**.
 
-**Research**: My current research focuses on multi-modal reasoning models, efficient multi-modal large language Models. Particularly I'm interested in applying reinforcement learning to improve the reasoning capbility of LLMs。 
-My final goal is towards data-efficient and computation-efficient multi-modal large language models.
+### Research Overview
+
+My research focuses on **data- and compute-efficient (multimodal) LLMs, MoE, efficient inference, and multimodal &amp; agentic evaluation**:
+
+- **Compute Efficiency**: Parameter-efficient MoE and weight-shared recurrence (*UniPool*, *MoE Granularity &times; Recurrence*), visual/video token compression for fast inference (*LLaVA-CR*, *VisToG*), and sample-efficient NAS (*Arch-Graph*).
+- **Data Efficiency**: Data-efficient multimodal reinforcement learning (*ACRE*), replay-free forgetting mitigation in MLLM instruction tuning (*CHORD*), and zero-extra-data vision-language refinement (*HELIP*).
+- **Evaluation Efficiency**: Principled evaluation methodology and statistical validity auditing for multimodal and agentic benchmarks, alongside white-box evaluation of code-driven video generation paradigms and minimal sufficient 3D control boundaries.
+- **Multimodal LLM Systems**: Omni-modal instruction parsing and multi-turn conversational image generation (*DialogGen*, *HunyuanDiT*).
+
+### Impact &amp; Deployment
+
+- **Open-Source &amp; Deployment**: *DialogGen* open-sourced with [HunyuanDiT](https://github.com/Tencent-Hunyuan/HunyuanDiT) (4.2K+ GitHub Stars) and deployed in Tencent Yuanbao.
+- **Publications**: 620+ citations on [Google Scholar](https://scholar.google.com/citations?user=DNEb94sAAAAJ) across NeurIPS, CVPR, ACL, and NAACL. See my [full publication list]({{ '/publications/' | relative_url }}) and [research profile / CV]({{ '/cv/' | relative_url }}) for details.
 
 **Feel free to reach out if you are interested in my research or would like to discuss potential collaborations!**
-You can contact me via email(centaurus923@gmail.com) or wechat(Centaurus_alpha)
-
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
-
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->

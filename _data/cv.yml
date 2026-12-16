@@ -2,96 +2,82 @@
   type: map
   contents:
     - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
+      value: Minbin Huang
+    - name: Current Position
+      value: "Ph.D. Candidate, The Chinese University of Hong Kong (CUHK) (Expected Graduation: July 2027)"
+    - name: Research Interests
+      value: Data- &amp; Compute-Efficient (Multimodal) LLMs, MoE, Efficient Inference, and Multimodal &amp; Agentic Evaluation
+    - name: Email
+      value: '<a href="mailto:centaurus923@gmail.com">centaurus923@gmail.com</a>'
+    - name: WeChat
+      value: Centaurus_alpha
+    - name: Profiles
+      links:
+        - name: Google Scholar (620+ Citations)
+          link: https://scholar.google.com/citations?user=DNEb94sAAAAJ
+        - name: GitHub
+          link: https://github.com/Centaurus982034
+        - name: Publications
+          link: /publications/
 
 - title: Education
   type: time_table
   contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
+    - title: Ph.D. in Information Systems
+      institution: The Chinese University of Hong Kong (CUHK)
+      department: Department of Systems Engineering and Engineering Management
+      year: 2023 - 2027
+      location: Hong Kong SAR
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
+        - 'Aug. 2023 &ndash; Jul. 2027 (Expected)'
+        - 'Advisor: Prof. <a href="https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/" target="_blank">Hong Cheng</a>'
+        - 'Research Focus: Data- &amp; Compute-Efficient (Multimodal) LLMs, MoE, Efficient Inference, and Multimodal &amp; Agentic Evaluation'
+    - title: M.S. in Pattern Recognition &amp; Intelligent Systems
+      institution: Sun Yat-sen University (SYSU)
+      department: School of Intelligent Systems Engineering
+      year: 2020 - 2023
+      location: Guangzhou, China
       description:
-        - Description 1.
-        - Description 2.
-
-- title: Experience
-  type: time_table
-  contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
+        - 'Advisor: Prof. <a href="https://www.sysu-hcp.net/faculty/xiaodanliang.html" target="_blank">Xiaodan Liang</a>'
+    - title: B.S. in Mathematics &amp; Applied Mathematics
+      institution: Sun Yat-sen University (SYSU)
+      department: School of Mathematics
+      year: 2016 - 2020
+      location: Guangzhou, China
       description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
+        - 'GPA: 3.8 / 4.0 &middot; First-Class Scholarship'
 
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
+- title: Research Highlights
   type: nested_list
   contents:
-    - title: Topic 1.
+    - title: "I. Compute Efficiency — Model Architectures &amp; Efficient Inference"
       items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
+        - '<b>UniPool</b>: Parameter-efficient MoE framework that learns expert-to-layer ownership during a brief global-access phase before locking into a layer-private MoE, matching or outperforming standard MoE with significantly fewer expert parameters and minimal post-lock overhead.'
+        - '<b>MoE Expert Granularity &times; Weight-Shared Recurrence</b>: Controlled scaling study across expert granularities and recurrence depths, isolating weight sharing as an independent architectural factor and establishing configuration guidelines for coarse vs. fine-grained MoEs.'
+        - '<b>VisToG &amp; LLaVA-CR</b>: Visual and video token compression frameworks using learnable semantic grouping (<i>VisToG</i>) and training-free spatiotemporal aggregation (<i>LLaVA-CR</i>) to substantially reduce MLLM inference latency while preserving accuracy.'
+        - '<b>Arch-Graph</b>: Formulated task-transferable neural architecture search as ranking on a task-conditioned architecture relation graph, substantially improving sample efficiency.'
+    - title: "II. Data Efficiency — Better Utilization of Existing Data"
       items:
-        - Description 1.
-        - Description 2.
+        - '<b>CHORD</b>: Plug-and-play MMD regularizer aligning visual and text hidden representations during MLLM instruction tuning to mitigate language degradation without extra text data, teacher models, or inference overhead.'
+        - '<b>ACRE</b>: Data-efficient multimodal reinforcement learning extension of GRPO using post-reasoning option-shuffle consistency to penalize spurious reasoning without an extra reward model, achieving strong video and math reasoning with a fraction of standard RL data.'
+        - '<b>HELIP</b>: Zero-extra-data hard-pair refinement for pretrained CLIP-style vision-language models, consistently boosting zero-shot accuracy in only two additional epochs.'
+    - title: "III. Evaluation Efficiency — Evaluation Methodology &amp; Benchmark Validity"
+      items:
+        - '<b>Code-Driven Video Generation &amp; 3D Control Evaluation</b>: Explores evaluation methodology beyond pixel-only metrics by shifting upstream toward white-box code engineering quality, analyzing cost-to-outcome trade-offs across programmatic, rendering-based, and diffusion video generation paradigms, and studying minimal sufficient 3D control boundaries.'
+        - '<b>Principled Evaluation Design &amp; Benchmark Validity Auditing</b>: Designed unified evaluation protocols across heterogeneous multimodal and agentic tasks, and developed ranking-consistency and partial-order diagnostics to uncover construct-validity biases, ambiguous task specifications, and scoring misalignment in widely used public benchmarks.'
+    - title: "IV. Multimodal LLM Systems — Omni-Modal Understanding &amp; Generation"
+      items:
+        - '<b>DialogGen</b>: Aligned MLLMs with text-to-image diffusion models (<i>HunyuanDiT</i>) via prompt alignment and bilingual error-correction dialogue data for coherent multi-turn interactive generation, alongside the <i>DialogBen</i> benchmark; open-sourced and deployed in Tencent Yuanbao.'
+        - '<b>Omni-Modal Agent Instruction Parsing</b>: Developed omni-modal (text, image, audio, video) LLM pipelines translating multimodal user inputs into structured, executable commands for video-creation agents.'
 
-- title: Other Interests
+- title: Industry Collaborations
   type: list
   contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+    - '<b>Tencent (Hunyuan) &mdash; Qingyun Program &amp; Research Intern</b> (Shenzhen, China): Principled multimodal &amp; agentic evaluation methodology, high-level evaluation of code-driven video generation and 3D control, replay-free MLLM regularization (CHORD), and multi-turn conversational image generation (DialogGen / HunyuanDiT).'
+    - '<b>ByteDance &mdash; Research Intern</b> (Shenzhen, China): Omni-modal (text, image, audio, video) LLM development for structured agent instruction parsing in video-creation workflows.'
+
+- title: Impact and Deployment
+  type: list
+  contents:
+    - '<b>DialogGen &amp; HunyuanDiT</b>: Open-sourced with <a href="https://github.com/Tencent-Hunyuan/HunyuanDiT" target="_blank">HunyuanDiT</a> (4.2K+ GitHub Stars) and deployed in <b>Tencent Yuanbao</b>.'
+    - '<b>Scholarly Impact</b>: 620+ Google Scholar citations across NeurIPS, CVPR, ACL, and NAACL. See the complete <a href="/publications/">Publications</a> list.'

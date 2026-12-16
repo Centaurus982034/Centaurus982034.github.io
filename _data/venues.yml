@@ -1,9 +1,14 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"CVPR":
   color: "#00369f"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"NeurIPS":
+  color: "#5b2c6f"
 
-"Vision":
-  color: "#009f36"
+"ACL":
+  color: "#1a5276"
+
+"NAACL":
+  color: "#1f618d"
+
+"arXiv":
+  color: "#6c757d"
