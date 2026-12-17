@@ -6,29 +6,38 @@
 
 :root {
   color-scheme: light;
-  --global-bg-color: #{$white-color};
+  --global-bg-color: #{$paper-color};
   --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #{$black-color};
-  --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purple-color};
-  --global-hover-color: #{$purple-color};
+  --global-text-color: #{$ink-color};
+  --global-text-color-light: #{$slate-color};
+  --global-theme-color: #{$navy-color};
+  --global-hover-color: #{$navy-color-bright};
   --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-dark};
-  --global-footer-text-color: #{$grey-color-light};
-  --global-footer-link-color: #{$white-color};
-  --global-distill-app-color: #{$grey-color};
-  --global-divider-color: rgba(0, 0, 0, 0.1);
-  --global-card-bg-color: #{$white-color};
-  --global-highlight-color: #{$red-color-dark};
+  --global-footer-bg-color: #{$paper-color};
+  --global-footer-text-color: #{$slate-color};
+  --global-footer-link-color: #{$ink-color};
+  --global-distill-app-color: #{$slate-color};
+  --global-divider-color: #{rgba($ink-color, 0.1)};
+  --global-card-bg-color: #{$paper-color};
+  --global-highlight-color: #{$crimson-color};
   --global-back-to-top-bg-color: rgba(
-    #{color.channel($black-color, "red", $space: rgb)},
-    #{color.channel($black-color, "green", $space: rgb)},
-    #{color.channel($black-color, "blue", $space: rgb)},
-    0.4
+    #{color.channel($ink-color, "red", $space: rgb)},
+    #{color.channel($ink-color, "green", $space: rgb)},
+    #{color.channel($ink-color, "blue", $space: rgb)},
+    0.55
   );
   --global-back-to-top-text-color: #{$white-color};
-  --global-newsletter-bg-color: #{$white-color};
-  --global-newsletter-text-color: #{$black-color};
+  --global-newsletter-bg-color: #{$paper-color};
+  --global-newsletter-text-color: #{$ink-color};
+
+  // Extended tokens used by _custom.scss
+  --global-theme-color-soft: #{rgba($navy-color, 0.07)};
+  --global-theme-color-border: #{rgba($navy-color, 0.3)};
+  --global-focus-ring-color: #{rgba($navy-color, 0.2)};
+  --global-surface-color: #{$paper-tint-color};
+  --global-border-strong-color: #{rgba($ink-color, 0.18)};
+  --global-navbar-bg-color: #{rgba($paper-color, 0.8)};
+  --global-shadow-soft: 0 1px 2px #{rgba($ink-color, 0.06)}, 0 12px 28px -12px #{rgba($ink-color, 0.22)};
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
@@ -44,8 +53,6 @@
   --global-danger-block-title: #c00;
 
   #light-toggle-system {
-    padding-left: 10px;
-    padding-top: 12px;
     display: block;
   }
 
@@ -78,19 +85,20 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --global-bg-color: #{$grey-color-dark};
+  --global-bg-color: #{$night-color};
   --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #{$grey-color-light};
-  --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$cyan-color};
-  --global-hover-color: #{$cyan-color};
-  --global-hover-text-color: #{$white-color};
-  --global-footer-bg-color: #{$grey-color-light};
-  --global-footer-text-color: #{$grey-color-dark};
-  --global-footer-link-color: #{$black-color};
-  --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{$grey-900};
+  --global-text-color: #{$mist-color};
+  --global-text-color-light: #{$fog-color};
+  --global-theme-color: #{$sky-color};
+  --global-hover-color: #{$sky-color-bright};
+  --global-hover-text-color: #{$night-color};
+  --global-footer-bg-color: #{$night-color};
+  --global-footer-text-color: #{$fog-color};
+  --global-footer-link-color: #{$mist-color};
+  --global-distill-app-color: #{$fog-color};
+  --global-divider-color: #{rgba($white-color, 0.1)};
+  --global-card-bg-color: #{$night-raised-color};
+  --global-highlight-color: #{$rose-color};
   --global-back-to-top-bg-color: rgba(
     #{color.channel($white-color, "red", $space: rgb)},
     #{color.channel($white-color, "green", $space: rgb)},
@@ -98,8 +106,17 @@ html[data-theme="dark"] {
     0.5
   );
   --global-back-to-top-text-color: #{$black-color};
-  --global-newsletter-bg-color: #{$grey-color-light};
-  --global-newsletter-text-color: #{$grey-color-dark};
+  --global-newsletter-bg-color: #{$night-raised-color};
+  --global-newsletter-text-color: #{$mist-color};
+
+  // Extended tokens used by _custom.scss
+  --global-theme-color-soft: #{rgba($sky-color, 0.1)};
+  --global-theme-color-border: #{rgba($sky-color, 0.36)};
+  --global-focus-ring-color: #{rgba($sky-color, 0.26)};
+  --global-surface-color: #{$night-tint-color};
+  --global-border-strong-color: #{rgba($white-color, 0.2)};
+  --global-navbar-bg-color: #{rgba($night-color, 0.74)};
+  --global-shadow-soft: 0 1px 2px #{rgba($black-color, 0.4)}, 0 12px 28px -12px #{rgba($black-color, 0.7)};
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
@@ -129,8 +146,6 @@ html[data-theme-setting="dark"] {
   }
 
   #light-toggle-dark {
-    padding-left: 10px;
-    padding-top: 12px;
     display: block;
   }
 
@@ -154,8 +169,6 @@ html[data-theme-setting="light"] {
   }
 
   #light-toggle-light {
-    padding-left: 10px;
-    padding-top: 12px;
     display: block;
   }
 }

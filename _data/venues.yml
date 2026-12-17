@@ -1,14 +1,14 @@
 "CVPR":
-  color: "#00369f"
+  color: "#2a4494"
 
 "NeurIPS":
-  color: "#5b2c6f"
+  color: "#5a4a9c"
 
 "ACL":
-  color: "#1a5276"
+  color: "#1f6583"
 
 "NAACL":
-  color: "#1f618d"
+  color: "#2a7c93"
 
 "arXiv":
-  color: "#6c757d"
+  color: "#5d6878"
